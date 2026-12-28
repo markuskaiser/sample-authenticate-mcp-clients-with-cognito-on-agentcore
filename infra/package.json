@@ -1,0 +1,20 @@
+{
+  "name": "agentcore-auth-infra",
+  "version": "0.1.0",
+  "license": "MIT-0",
+  "private": true,
+  "description": "AWS CDK app: Cognito, AgentCore Gateway, AgentCore Runtime and the CloudFront discovery facade",
+  "type": "module",
+  "scripts": {
+    "cdk": "cdk"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.275.0",
+    "aws-jwt-verify": "5.2.1",
+    "constructs": "10.8.1"
+  },
+  "devDependencies": {
+    "aws-cdk": "2.1146.1",
+    "esbuild": "0.28.2"
+  }
+}

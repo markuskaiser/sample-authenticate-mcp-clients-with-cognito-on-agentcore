@@ -1,0 +1,9 @@
+{
+  "account": "111111111111",
+  "region": "eu-central-1",
+  "domainName": "mcp.example.com",
+  "hostedZoneId": "Z0123456789EXAMPLE",
+  "hostedZoneName": "example.com",
+  "authDomainName": "auth.example.com",
+  "prefix": "agentcore-auth"
+}

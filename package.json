@@ -1,0 +1,35 @@
+{
+  "name": "sample-authenticate-mcp-clients-with-cognito-on-agentcore",
+  "version": "0.1.0",
+  "license": "MIT-0",
+  "private": true,
+  "description": "Inbound authorization with Amazon Cognito for MCP servers on Amazon Bedrock AgentCore Gateway and AgentCore Runtime",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "workspaces": [
+    "infra"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:python": "cd mcp-server && uv run ruff check . && uv run ruff format --check . && uv run pytest -q",
+    "build:mcp-server": "bash mcp-server/scripts/package.sh",
+    "cdk": "npm run cdk -w infra --"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.5",
+    "eslint": "10.13.0",
+    "eslint-config-prettier": "10.1.8",
+    "globals": "17.13.0",
+    "prettier": "3.9.10",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.72.1",
+    "vitest": "5.0.5"
+  }
+}

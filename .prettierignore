@@ -1,0 +1,5 @@
+package-lock.json
+**/cdk.out
+mcp-server/build
+mcp-server/.venv
+**/node_modules
